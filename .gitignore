@@ -1,0 +1,17 @@
+
+
+# Temporary files
+~$*
+.DS_Store
+Thumbs.db
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.zip
+*.rar
+*.7z
+~$*
