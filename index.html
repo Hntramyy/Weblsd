@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17243b">
+  <title>Ôn tập Lịch sử Đảng</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="study-data.js?v=lms1"></script>
+  <script defer src="app.js?v=lms1"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-view="dashboard" aria-label="Trang tổng quan">
+        <span class="brand-mark">LS</span>
+        <span><strong>Ôn tập LSD</strong><small>Lịch sử Đảng</small></span>
+      </a>
+
+      <div class="nav-label">HỌC TẬP</div>
+      <nav class="primary-nav" aria-label="Điều hướng chính">
+        <button class="nav-item is-active" data-view="dashboard">
+          <span class="nav-icon">⌂</span><span>Tổng quan</span>
+        </button>
+        <button class="nav-item" data-view="sets">
+          <span class="nav-icon">▤</span><span>Danh sách bộ đề</span>
+          <span class="nav-count" id="set-count">0</span>
+        </button>
+        <button class="nav-item" data-view="textbook">
+          <span class="nav-icon">★</span><span>Đề từ giáo trình</span>
+          <span class="nav-count" id="textbook-count">0</span>
+        </button>
+        <button class="nav-item" data-view="lms">
+          <span class="nav-icon">◈</span><span>Đề LMS</span>
+          <span class="nav-count" id="lms-count">0</span>
+        </button>
+        <button class="nav-item" data-view="wrong">
+          <span class="nav-icon">↻</span><span>Câu cần ôn lại</span>
+          <span class="nav-count" id="wrong-count">0</span>
+        </button>
+        <button class="nav-item" data-view="history">
+          <span class="nav-icon">◷</span><span>Lịch sử làm bài</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-cta">
+        <div class="cta-orb">✳</div>
+        <strong>Ôn tập tổng hợp</strong>
+        <p>Trộn câu hỏi từ tất cả các bộ đề để luyện như thi thật.</p>
+        <button class="button button-lime button-full" data-action="shuffle-all">Trộn toàn bộ câu</button>
+      </div>
+
+      <div class="sidebar-footer">
+        <span class="saved-dot"></span>
+        <span>Dữ liệu lưu trên thiết bị này</span>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">LS</span><strong>Ôn tập LSD</strong></div>
+        <div class="topbar-heading">
+          <span class="eyebrow">KHÔNG GIAN ÔN TẬP CỦA BẠN</span>
+          <h1 id="page-title">Tổng quan</h1>
+        </div>
+        <div class="topbar-actions">
+          <label class="search-box" for="global-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="global-search" type="search" placeholder="Tìm bộ đề..." autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <button class="icon-button mobile-menu" data-action="toggle-menu" aria-label="Mở menu">☰</button>
+        </div>
+      </header>
+
+      <main id="main-content" tabindex="-1"></main>
+      <footer class="page-footer">
+        <span>Ôn tập Lịch sử Đảng</span>
+        <span>Tiến độ và lịch sử chỉ lưu trong trình duyệt này</span>
+      </footer>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
